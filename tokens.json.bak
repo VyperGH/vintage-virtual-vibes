@@ -1,0 +1,14 @@
+{
+  "accessToken": "346mpr09iyo1hhzg3qee6eeqchbdsa",
+  "refreshToken": "ez0xpzyrz6fqxe5ksua8vkt4rb4k3c9tkhjzxjvkzkqkjrrkwi",
+  "expiresAt": 1788144615091,
+  "scope": [
+    "bits:read",
+    "channel:manage:redemptions",
+    "channel:read:redemptions",
+    "channel:read:subscriptions",
+    "moderator:read:followers"
+  ],
+  "userId": "1376181840",
+  "login": "vintagevirtualvibes"
+}

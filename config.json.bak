@@ -1,0 +1,116 @@
+{
+  "_comment": "Copy this file to config.json and fill in your real values. Never share config.json once it has your API key in it.",
+  "goveeApiKey": "81fa608b-dba9-4cc4-b35f-e574cfaf59b1",
+  "port": 4750,
+  "minDelayBetweenCommandsMs": 350,
+  "twitch": {
+    "clientId": "bc4attn23budzxb4hpwagxbeazowh8",
+    "clientSecret": "mxsm1i21tw74v3v1rsvuq9l9c7i28r",
+    "authPort": 3939
+  },
+  "devices": {
+    "lamp": {
+      "sku": "H6076",
+      "id": "16:CC:EF:8D:83:86:5D:63",
+      "idleScene": {
+        "_comment": "Optional. If set, the lamp returns to this scene after an alert's revertAfterMs elapses. Leave paramId/id as 0 to disable reverting entirely.",
+        "name": "Idle",
+        "paramId": 0,
+        "id": 0
+      },
+      "scenes": {
+        "_comment": "Fill these in from `npm run list-scenes`. Each key below is a Twitch event. Set revertAfterMs to 0 to leave the scene running instead of reverting.",
+        "follow": {
+          "name": "",
+          "paramId": 2381,
+          "id": 2273,
+          "revertAfterMs": 8000
+        },
+        "subscribe": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "resub": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "giftsub": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "cheer": {
+          "name": "FATHER'S DAY",
+          "paramId": 4911,
+          "id": 4364,
+          "revertAfterMs": 10000
+        },
+        "raid": {
+          "name": "KALEIDOSCOPE",
+          "paramId": 2380,
+          "id": 2272,
+          "revertAfterMs": 20000
+        }
+      }
+    },
+    "hexLights": {
+      "_comment": "Fill in from `npm run list-devices` and `npm run list-scenes -- hexLights`",
+      "sku": "H6061",
+      "id": "2F:84:EF:4C:C0:C6:21:34",
+      "idleScene": {
+        "name": "Idle",
+        "paramId": 0,
+        "id": 0
+      },
+      "scenes": {
+        "follow": {
+          "name": "FLOW",
+          "paramId": 2381,
+          "id": 2273,
+          "revertAfterMs": 8000
+        },
+        "subscribe": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "resub": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "giftsub": {
+          "name": "POKER",
+          "paramId": 2377,
+          "id": 2269,
+          "revertAfterMs": 15000
+        },
+        "cheer": {
+          "name": "FATHER'S DAY",
+          "paramId": 4911,
+          "id": 4364,
+          "revertAfterMs": 10000
+        },
+        "raid": {
+          "name": "KALEIDOSCOPE",
+          "paramId": 2380,
+          "id": 2272,
+          "revertAfterMs": 20000
+        }
+      }
+    }
+  },
+
+  "channelPointColor": {
+    "rewardTitle": "Change Light Color",
+    "devices": [],
+    "revertAfterMs": 0
+  }
+}

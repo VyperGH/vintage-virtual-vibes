@@ -86,3 +86,20 @@ export async function activateScene(apiKey, sku, device, { paramId, id }) {
     },
   });
 }
+
+/** Set a device's solid RGB color (0-255 each). */
+export async function setColor(apiKey, sku, device, { r, g, b }) {
+  const value = ((r & 0xff) << 16) | ((g & 0xff) << 8) | (b & 0xff);
+  return govFetch(apiKey, "/router/api/v1/device/control", {
+    requestId: newRequestId(),
+    payload: {
+      sku,
+      device,
+      capability: {
+        type: "devices.capabilities.color_setting",
+        instance: "colorRgb",
+        value,
+      },
+    },
+  });
+}

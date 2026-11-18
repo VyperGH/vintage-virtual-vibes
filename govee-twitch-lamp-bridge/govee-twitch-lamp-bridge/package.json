@@ -1,0 +1,26 @@
+{
+  "name": "govee-twitch-lamp-bridge",
+  "version": "1.0.0",
+  "description": "Standalone bridge that listens to Twitch directly and triggers real Govee light scenes/colors (across one or more devices) on Follow/Sub/Cheer/Raid/Channel-Points events.",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "tray": "electron .",
+    "create-shortcut": "powershell -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1",
+    "list-devices": "node scripts/list-devices.js",
+    "list-scenes": "node scripts/list-scenes.js",
+    "migrate-config": "node scripts/migrate-config.js",
+    "create-reward": "node scripts/create-reward.js",
+    "test": "node test/smoke.test.mjs && node test/auth.test.mjs && node test/parseColor.test.mjs && node test/redemption.test.mjs && node test/twitchApi.test.mjs && node test/logger.test.mjs && node test/bridge.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "electron": "^30.0.0",
+    "express": "^4.19.2",
+    "open": "^11.0.0",
+    "ws": "^8.21.3"
+  }
+}
