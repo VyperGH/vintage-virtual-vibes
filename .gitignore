@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Other projects living in this folder (not part of the website)
+/govee-twitch-lamp-bridge/
+/govee-twitch-lamp-bridge 2/
+/govee-twitch-lamp-bridge--OLD/
+/New-Bridge/
+/OBS Sources/
+/Transcribe/
+/vvv-broadcast/
