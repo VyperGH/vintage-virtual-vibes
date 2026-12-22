@@ -9,6 +9,11 @@ const episodes = [
     image: "/comics/RedHouse.jpeg",
     date: "December 10, 2026",
   },
+  {
+    title: "Vyp's Big Buck",
+    image: "/comics/VypsBigBuck.jpeg",
+    date: "December 21, 2026",
+  },
 ]
 
 export default function Comics() {
