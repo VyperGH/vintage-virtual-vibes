@@ -14,22 +14,21 @@ const episodes = [
     image: "/comics/VypsBigBuck.jpeg",
     date: "December 21, 2026",
   },
-    {
+  {
     title: "Distrought SSL",
     image: "/comics/DistroughtSSL.jpeg",
     date: "December 21, 2026",
   },
-      {
-    title: "Distrought Get's Knocked",
+  {
+    title: "Distrought Gets Knocked",
     image: "/comics/DistroughtGetsKnocked.jpeg",
     date: "December 22, 2026",
   },
-        {
+  {
     title: "Merry Christmas!",
     image: "/comics/Christmas2026.jpeg",
     date: "December 25, 2026",
   },
-]
 ]
 
 export default function Comics() {
